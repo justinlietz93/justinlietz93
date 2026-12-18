@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Void_Dynamics_Model_(VDM)-Phase_Calculus_%7C_Physics_%7C_Emergent_Cognition-1A1A1A?style=for-the-badge" alt="Void Dynamics Model (VDM)"></br>
+  <img src="https://img.shields.io/badge/Void_Dynamics_Model_(VDM)-Phase_Calculus_%7C_Physics_%7C_Emergent_Design-1A1A1A?style=for-the-badge" alt="Void Dynamics Model (VDM)"></br>
   <p><em>An independent research program in foundational mathematics, falsifiable physics, and zero-training emergent cognition, with Phase Calculus serving as a structural pillar of the current work.</em></p>
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&duration=4000&pause=1000&color=A6CE39&center=true&vCenter=true&width=500&lines=Lineage%3A+AMN+%E2%86%92+FUM+%E2%86%92+VDM;Built+to+be+falsified;Zero-trust+auditable+physics;Phase+Calculus;Zero-training+emergent+cognition" alt="Typing SVG">
 </div>
@@ -7,7 +7,7 @@
 </br>
 
 <div align="center">
-  <h3><strong>Fund foundational mathematics, zero-trust physics, and emergent cognition.</strong></h3>
+  <h3><strong>Fund foundational mathematics, zero-trust physics, and emergent machine cognition.</strong></h3>
   <p><em>Sponsor my work and research to unlock private adversarial packages, raw compute logs, and unreleased runtimes.</em></p>
   </br>
   <a href="https://github.com/sponsors/justinlietz93"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>
